@@ -1,11 +1,11 @@
 import { create } from 'zustand';
 import { createJSONStorage, persist, type StateStorage } from 'zustand/middleware';
-import { COA_QUESTION_BANK } from '../data/coaBank';
+import { SEA_QUESTION_BANK } from '../data/seaBank';
 import { getSectionTitle } from '../data/units';
 import { buildSectionQuestions, computeQuizResults } from '../engine/quizEngine';
 import type { ActiveQuizSession, SectionKey, ThemeMode } from '../types';
 
-export const QUESTION_BANK = COA_QUESTION_BANK;
+export const QUESTION_BANK = SEA_QUESTION_BANK;
 
 interface BestRecord {
   bestPercentage: number;

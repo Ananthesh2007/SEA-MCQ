@@ -3,7 +3,7 @@ import { EXPLANATIONS } from './explanations';
 import { ALL_QUESTIONS } from './questions';
 import { UNIT_BY_ID } from './units';
 
-export const COA_QUESTION_BANK: Question[] = ALL_QUESTIONS.map((raw) => {
+export const SEA_QUESTION_BANK: Question[] = ALL_QUESTIONS.map((raw) => {
   const correctIndex = raw.options.findIndex(
     (o) => o.id === raw.correctOptionId
   );

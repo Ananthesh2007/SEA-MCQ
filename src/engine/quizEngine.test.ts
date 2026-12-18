@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { COA_QUESTION_BANK } from '../data/coaBank';
+import { SEA_QUESTION_BANK } from '../data/seaBank';
 import { UNITS } from '../data/units';
 import {
   buildSectionQuestions,
@@ -12,17 +12,17 @@ import {
 describe('SEA Question Bank Integrity', () => {
   it('verifies all five unit question counts (51 + 48 + 30 + 30 + 30 = 189)', () => {
     expect(UNITS.map((u) => u.questionCount)).toEqual([51, 48, 30, 30, 30]);
-    expect(COA_QUESTION_BANK).toHaveLength(189);
+    expect(SEA_QUESTION_BANK).toHaveLength(189);
 
     for (const u of UNITS) {
-      const unitQs = getUnitQuestions(COA_QUESTION_BANK, u.id);
+      const unitQs = getUnitQuestions(SEA_QUESTION_BANK, u.id);
       expect(unitQs).toHaveLength(u.questionCount);
     }
   });
 
   it('verifies every question has 4 options, valid correctIndex, and non-empty explanation', () => {
     const ids = new Set<string>();
-    for (const q of COA_QUESTION_BANK) {
+    for (const q of SEA_QUESTION_BANK) {
       expect(ids.has(q.id)).toBe(false);
       ids.add(q.id);
       expect(q.options).toHaveLength(4);
@@ -35,7 +35,7 @@ describe('SEA Question Bank Integrity', () => {
 
 describe('Quiz Engine (DS-aligned)', () => {
   it('generates Mixed Practice with exactly 4 questions per unit (20 total, no duplicates)', () => {
-    const mixed = generateMixedPractice(COA_QUESTION_BANK);
+    const mixed = generateMixedPractice(SEA_QUESTION_BANK);
     expect(mixed).toHaveLength(20);
 
     const uniqueIds = new Set(mixed.map((q) => q.id));
@@ -53,7 +53,7 @@ describe('Quiz Engine (DS-aligned)', () => {
   });
 
   it('preserves correctOptionId mapping when options are randomized', () => {
-    for (const q of COA_QUESTION_BANK.slice(0, 30)) {
+    for (const q of SEA_QUESTION_BANK.slice(0, 30)) {
       const sq = toSessionQuestion(q, true);
       const expectedText = q.options[q.correctIndex];
       const matchedOpt = sq.options.find((o) => o.id === sq.correctOptionId);
@@ -64,7 +64,7 @@ describe('Quiz Engine (DS-aligned)', () => {
 
   it('computes score, percentage, accuracy, and unitBreakdown accurately', () => {
     const sessionQuestions = buildSectionQuestions(
-      COA_QUESTION_BANK,
+      SEA_QUESTION_BANK,
       'mixed',
       true
     );
