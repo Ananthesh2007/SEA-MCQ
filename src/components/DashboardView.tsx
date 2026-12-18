@@ -33,7 +33,7 @@ export const DashboardView: React.FC = () => {
         <div className="flex items-center gap-3">
           <span className="inline-block w-6 h-[2px] bg-[#A8322B] dark:bg-[#C7473D] shrink-0" />
           <span className="font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.14em] text-[#777168] dark:text-[#9E968B]">
-            CAO SEE MCQ
+            SEA MCQ
           </span>
         </div>
 
@@ -44,15 +44,15 @@ export const DashboardView: React.FC = () => {
             transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
             className="font-serif text-[clamp(2.2rem,5vw,4.35rem)] leading-[0.98] tracking-[-0.02em] text-[#24211E] dark:text-[#EDE9DF]"
           >
-            COMPUTER ARCHITECTURE &amp;{' '}
-            <span className="italic">ORGANIZATION.</span>
+            SOFTWARE ENGINEERING &amp;{' '}
+            <span className="italic">APPLICATIONS.</span>
           </motion.h1>
         </div>
 
         {/* Sub-meta Bar */}
         <div className="pt-3 pb-4 border-b border-[#24211E] dark:border-[#EDE9DF]/70 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
           <p className="font-serif italic text-lg sm:text-xl text-[#777168] dark:text-[#9E968B]">
-            Practice. Understand. Master Computer Architecture.
+            Practice. Understand. Master Software Engineering.
           </p>
           <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#777168] dark:text-[#9E968B] tabular-nums">
             05 UNITS / {TOTAL_QUESTIONS} QUESTIONS
@@ -182,10 +182,10 @@ export const DashboardView: React.FC = () => {
       {/* Editorial Colophon */}
       <div className="mt-14 pt-5 border-t border-[#24211E]/15 dark:border-[#EDE9DF]/12 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-[#777168] dark:text-[#9E968B]">
         <span className="font-serif italic text-base text-[#777168] dark:text-[#9E968B]">
-          CAO SEE MCQ
+          SEA MCQ
         </span>
         <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#777168] dark:text-[#9E968B]">
-          Practice. Understand. Master Computer Architecture.
+          Practice. Understand. Master Software Engineering.
         </span>
       </div>
     </div>

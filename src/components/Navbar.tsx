@@ -47,7 +47,7 @@ export const Navbar: React.FC = () => {
             />
           </svg>
           <span className="font-serif text-xl sm:text-2xl tracking-[-0.01em] text-[#24211E] leading-none dark:text-[#EDE9DF]">
-            CAO SEE MCQ
+            SEA MCQ
           </span>
         </button>
 

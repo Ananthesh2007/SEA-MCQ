@@ -31,7 +31,7 @@ export function App() {
       <footer className="w-full max-w-[1200px] mx-auto px-6 sm:px-10 pb-8 pt-2">
         <div className="pt-5 border-t border-[#24211E]/15 dark:border-[#EDE9DF]/12 text-center">
           <p className="font-serif italic text-sm tracking-[0.01em] text-[#777168] dark:text-[#9E968B]">
-            COMPUTER ARCHITECTURE &amp; ORGANIZATION · Practice. Understand. Master Architecture.
+            SOFTWARE ENGINEERING &amp; APPLICATIONS · Practice. Understand. Master Software Engineering.
           </p>
         </div>
       </footer>

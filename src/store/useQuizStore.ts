@@ -250,7 +250,7 @@ export const useQuizStore = create<QuizStoreState>()(
         }),
     }),
     {
-      name: 'coa-cse211-practice-v1',
+      name: 'sea-mcq-practice-v1',
       storage: createJSONStorage(() => safeLocalStorage),
       partialize: (state) => ({
         theme: state.theme,

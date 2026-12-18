@@ -15,7 +15,7 @@ describe('useQuizStore (DS-aligned)', () => {
   it('locks answer on first selection and prevents changing it', () => {
     useQuizStore.getState().startSession('unit-1', false);
     const session = useQuizStore.getState().activeSession!;
-    expect(session.questions).toHaveLength(29);
+    expect(session.questions).toHaveLength(51);
 
     const q = session.questions[0];
     const firstOpt = q.options[0].id;
@@ -70,10 +70,10 @@ describe('useQuizStore (DS-aligned)', () => {
   });
 
   it('recovers safely from corrupted localStorage data', async () => {
-    localStorage.setItem('coa-cse211-practice-v1', '{corrupted-json');
+    localStorage.setItem('sea-mcq-practice-v1', '{corrupted-json');
     await useQuizStore.persist.rehydrate();
     expect(useQuizStore.getState().activeSession).toBeNull();
     expect(useQuizStore.getState().theme).toBe('light');
-    expect(localStorage.getItem('coa-cse211-practice-v1')).toBeNull();
+    expect(localStorage.getItem('sea-mcq-practice-v1')).toBeNull();
   });
 });

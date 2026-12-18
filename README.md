@@ -1,6 +1,6 @@
-# CAO SEE MCQ
+# SEA MCQ
 
-An editorial, frontend-only MCQ practice platform for **Computer Architecture & Organization** featuring 158 authentic questions across five syllabus units, immediate answer feedback, explanations, and stratified Mixed Practice.
+An editorial, frontend-only MCQ practice platform for **Software Engineering and Applications** featuring 189 questions across five syllabus units, immediate answer feedback, explanations, and stratified Mixed Practice.
 
 ## Technology Stack
 
@@ -14,11 +14,11 @@ An editorial, frontend-only MCQ practice platform for **Computer Architecture & 
 
 ## Question Bank Structure
 
-- **Unit 01**: Computer Fundamentals, Performance and Addressing Modes (`29` questions)
-- **Unit 02**: Basic Processing Unit (`30` questions)
-- **Unit 03**: Memory Organization (`38` questions)
-- **Unit 04**: I/O Organization and Arithmetic Algorithms (`31` questions)
-- **Unit 05**: Computer Architecture, RISC and Pipelining (`30` questions)
+- **Unit 01**: Introduction to Software Engineering and SDLC (`51` questions)
+- **Unit 02**: Software Design and Architecture (`48` questions)
+- **Unit 03**: Software Testing and Quality Assurance (`30` questions)
+- **Unit 04**: Software Project Management (`30` questions)
+- **Unit 05**: Software Applications and Emerging Trends (`30` questions)
 - **Mixed Practice**: `20` questions (4 randomly selected questions from each of the 5 units)
 
 ## Local Installation

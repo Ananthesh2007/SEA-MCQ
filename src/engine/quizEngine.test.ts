@@ -9,10 +9,10 @@ import {
   toSessionQuestion,
 } from './quizEngine';
 
-describe('COA Question Bank Integrity', () => {
-  it('verifies all five unit question counts (29 + 30 + 38 + 31 + 30 = 158)', () => {
-    expect(UNITS.map((u) => u.questionCount)).toEqual([29, 30, 38, 31, 30]);
-    expect(COA_QUESTION_BANK).toHaveLength(158);
+describe('SEA Question Bank Integrity', () => {
+  it('verifies all five unit question counts (51 + 48 + 30 + 30 + 30 = 189)', () => {
+    expect(UNITS.map((u) => u.questionCount)).toEqual([51, 48, 30, 30, 30]);
+    expect(COA_QUESTION_BANK).toHaveLength(189);
 
     for (const u of UNITS) {
       const unitQs = getUnitQuestions(COA_QUESTION_BANK, u.id);
